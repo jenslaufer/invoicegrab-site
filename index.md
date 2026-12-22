@@ -1,12 +1,12 @@
 # Amazon Rechnungen herunterladen – einzeln oder alle auf einmal
 
-Stand: 27. November 2026 · von Jens Laufer
+Stand: 22. Dezember 2026 · von Jens Laufer
 
 Kurz: Melde dich auf amazon.de an, öffne „Meine Bestellungen“, klicke bei der Bestellung auf „Rechnung“ und wähle die Rechnung aus. Die PDF öffnet sich im Browser – speichern, fertig. Einen Sammel-Download für Privatkonten hat Amazon nicht. Alle Rechnungen eines Zeitraums auf einmal lädt die Browser-Erweiterung InvoiceGrab als ZIP.
 
 - Chrome: [Chrome Web Store](https://chromewebstore.google.com/detail/gkjglloohfeojkcflpafcahfkabdflom)
 - Firefox: [Firefox Add-ons](https://addons.mozilla.org/de/firefox/addon/invoicegrab-amazon-rechnungen-/)
-- Kostenlos: 5 Rechnungen pro Lauf. PRO 19 €/Jahr.
+- Kostenlos: 5 Rechnungen pro Lauf. PRO 19 € einmalig, kein Abo.
 
 ## Amazon-Rechnung am PC herunterladen
 
@@ -54,7 +54,7 @@ Mit InvoiceGrab: Symbol anklicken, Zeitraum wählen, „Rechnungen als ZIP laden
 | Plan | Preis | Umfang |
 |---|---|---|
 | Free | kostenlos, dauerhaft, ohne Konto | 5 Rechnungen pro Lauf, GoBD-Dateinamen und `index.csv` |
-| Pro | 19 €/Jahr | unbegrenzt Rechnungen pro Lauf, ganze Jahre in einem Durchgang; Zahlung über ExtensionPay/Stripe |
+| Pro | 19 € einmalig, kein Abo | unbegrenzt Rechnungen pro Lauf, ganze Jahre in einem Durchgang; Zahlung über ExtensionPay/Stripe |
 
 ## Datenschutz
 

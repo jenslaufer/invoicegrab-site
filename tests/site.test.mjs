@@ -111,7 +111,7 @@ check('structured data parses and declares the right types', () => {
 
 // The PlaylistGrab lesson (2026-08-19): its store text promised a price that
 // the checkout never sold. Any money figure on this page must be one that
-// ExtPay actually offers for invoicegrab. Since 2026-11-03 that is 19 EUR/year only:
+// ExtPay actually offers for invoicegrab. Since 2026-12-22 that is 19 EUR once, no subscription;
 // the 3 EUR/month plan is archived (invoicegrab/store/listing.md, paywall-health-check
 // 2026-11-24 "Plan 'month' fehlt"). The site kept selling it for three weeks.
 const SOLD = ['19'];
@@ -120,13 +120,24 @@ check('no price on the page that ExtPay does not sell', () => {
   const found = [...text.matchAll(/(\d+(?:[.,]\d+)?)\s*(?:€|EUR|USD|\$)/gi)].map((m) => m[1]);
   const wrong = found.filter((f) => !SOLD.includes(f));
   assert(wrong.length === 0, `prices not sold by ExtPay: ${wrong.join(', ')}`);
-  assert(found.includes('19'), `yearly plan must be named, found: ${found.join(', ')}`);
+  assert(found.includes('19'), `the one-time plan must be named, found: ${found.join(', ')}`);
 });
 
 check('no monthly plan promised anywhere', () => {
   for (const f of ['index.html', 'index.md', 'faq.md', 'llms.txt']) {
     assert(!/€\s*\/\s*Monat|monatlich|pro Monat\b/i.test(read(f).replace(/zeigt pro Monat Bestellungen/g, '')),
       `${f} still offers a monthly plan`);
+  }
+});
+
+// 2026-12-21: a one-time buyer read "19 €/Jahr" and wrote to cancel a subscription.
+check('PRO is a one-time purchase, no subscription promised', () => {
+  const pages = readdirSync(root).filter((f) => /\.(html|md)$|^llms\.txt$/.test(f) && f !== 'README.md');
+  for (const f of pages) {
+    assert(!/€\s*\/\s*Jahr|jährlich|Abrechnung pro Jahr|zahlt das Abo/i.test(read(f)), `${f} still sells a subscription`);
+  }
+  for (const f of ['index.html', 'index.md', 'faq.md', 'llms.txt']) {
+    assert(/19 € einmalig/.test(read(f)), `${f} does not name 19 € einmalig`);
   }
 });
 

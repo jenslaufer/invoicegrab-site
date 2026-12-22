@@ -2,7 +2,7 @@
 
 > Browser-Erweiterung für Chrome und Firefox, die alle Rechnungs-PDFs der eigenen amazon.de-Bestellungen eines Zeitraums auf einmal als ZIP herunterlädt — GoBD-konform benannt, mit DATEV-tauglichem CSV-Index.
 
-InvoiceGrab läuft im Browser in der bestehenden Amazon-Sitzung: keine Zugangsdaten, kein Upload, kein Server. Unterstützt wird ausschließlich amazon.de. Kostenlos: 5 Rechnungen pro Lauf. PRO: 19 €/Jahr, unbegrenzt.
+InvoiceGrab läuft im Browser in der bestehenden Amazon-Sitzung: keine Zugangsdaten, kein Upload, kein Server. Unterstützt wird ausschließlich amazon.de. Kostenlos: 5 Rechnungen pro Lauf. PRO: 19 € einmalig, kein Abo, unbegrenzt.
 
 ## Seiten
 
