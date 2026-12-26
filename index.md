@@ -1,6 +1,6 @@
 # Amazon Rechnungen herunterladen – einzeln oder alle auf einmal
 
-Stand: 22. Dezember 2026 · von Jens Laufer
+Stand: 26. Dezember 2026 · von Jens Laufer
 
 Kurz: Melde dich auf amazon.de an, öffne „Meine Bestellungen“, klicke bei der Bestellung auf „Rechnung“ und wähle die Rechnung aus. Die PDF öffnet sich im Browser – speichern, fertig. Einen Sammel-Download für Privatkonten hat Amazon nicht. Alle Rechnungen eines Zeitraums auf einmal lädt die Browser-Erweiterung InvoiceGrab als ZIP.
 
@@ -41,6 +41,19 @@ Für private Konten hat Amazon keinen Sammel-Download. InvoiceGrab öffnet deine
 Von Hand, pro Beleg: Bestellung öffnen, Rechnung suchen (mal beim Händler, mal bei Amazon), PDF speichern und umbenennen, am Ende zählen, ob etwas fehlt.
 
 Mit InvoiceGrab: Symbol anklicken, Zeitraum wählen, „Rechnungen als ZIP laden“. Das ZIP mit PDFs und `index.csv` liegt im Download-Ordner, die Zusammenfassung sagt, was fehlt.
+
+## Alle Amazon-Rechnungen eines Jahres für die Steuer herunterladen
+
+1. Am Rechner „Meine Bestellungen“ auf amazon.de öffnen und auf das InvoiceGrab-Symbol klicken.
+2. Das Jahr wählen, zum Beispiel 2026.
+3. „Rechnungen als ZIP laden“ anklicken.
+4. Die `zusammenfassung.txt` im ZIP lesen. Dort stehen die Bestellungen ohne Rechnung. Diese Rechnungen beim Händler anfordern.
+
+Achtung beim Jahreswechsel: Der Jahresfilter bei Amazon und InvoiceGrab gehen nach dem Bestelldatum. Bei einer Einnahmenüberschussrechnung zählt in der Regel das Jahr, in dem du bezahlt hast (§ 11 Abs. 2 EStG). Eine Bestellung vom 30. Dezember 2026, die erst im Januar 2027 abgebucht wird, liegt also im ZIP für 2026, gehört aber ins Jahr 2027. Vergleiche die Bestellungen aus dem Dezember mit deinem Kontoauszug, auch die aus dem Dezember davor.
+
+Die PDF-Dateien aufheben, auch nach dem Ausdrucken. Für Buchungsbelege gelten acht Jahre (§ 147 AO). Im Zweifel den Steuerberater fragen.
+
+Kostenlos sind 5 Rechnungen pro Lauf. Für ein ganzes Jahr mit mehr Bestellungen brauchst du PRO für 19 € einmalig, ohne Abo.
 
 ## Was du bekommst
 
