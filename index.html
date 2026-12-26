@@ -122,7 +122,7 @@ footer a{color:var(--muted)}
 <header class="hero"><div class="wrap">
   <div class="kicker">Anleitung · Browser-Erweiterung für Chrome und Firefox</div>
   <h1>Amazon Rechnungen herunterladen – einzeln oder alle auf einmal</h1>
-  <p class="byline">Stand: 27. November 2026 · von Jens Laufer</p>
+  <p class="byline">Stand: 26. Dezember 2026 · von Jens Laufer</p>
   <p class="answer">Kurz: Melde dich auf amazon.de an, öffne „Meine Bestellungen“, klicke bei der
   Bestellung auf „Rechnung“ und wähle die Rechnung aus. Die PDF öffnet sich im Browser – speichern,
   fertig. Einen Sammel-Download für Privatkonten hat Amazon nicht. Alle Rechnungen eines Zeitraums
@@ -132,7 +132,7 @@ footer a{color:var(--muted)}
     <a class="cta alt" href="https://addons.mozilla.org/de/firefox/addon/invoicegrab-amazon-rechnungen-/">Zu Firefox hinzufügen</a>
   </div>
   <p class="under"><strong>Kostenlos: 5 Rechnungen pro Lauf.</strong>
-  PRO 19 €/Jahr. Läuft in deinem Browser mit deiner bestehenden
+  PRO 19 € einmalig, kein Abo. Läuft in deinem Browser mit deiner bestehenden
   Amazon-Anmeldung – keine Zugangsdaten, kein Upload, kein Server.</p>
 </div></header>
 
@@ -235,6 +235,29 @@ footer a{color:var(--muted)}
   </div>
 </div></section>
 
+<section id="jahr"><div class="wrap">
+  <h2>Alle Amazon-Rechnungen eines Jahres für die Steuer herunterladen</h2>
+  <p>Für die Steuer 2026 brauchst du alle Belege des Jahres. So geht es in einem Lauf:</p>
+  <ol class="steps">
+    <li>Öffne am Rechner <strong>„Meine Bestellungen“</strong> auf amazon.de und klicke auf das
+    InvoiceGrab-Symbol.</li>
+    <li>Wähle das Jahr, zum Beispiel <strong>2026</strong>.</li>
+    <li>Klicke auf <strong>„Rechnungen als ZIP laden“</strong>.</li>
+    <li>Lies die <span class="mono">zusammenfassung.txt</span> im ZIP. Dort stehen die Bestellungen
+    ohne Rechnung. Diese Rechnungen forderst du beim Händler an.</li>
+  </ol>
+  <p class="note"><strong>Achtung beim Jahreswechsel:</strong> Der Jahresfilter bei Amazon und
+  InvoiceGrab gehen nach dem <strong>Bestelldatum</strong>. Machst du eine
+  Einnahmenüberschussrechnung, zählt in der Regel das Jahr, in dem du bezahlt hast
+  (§ 11 Abs. 2 EStG). Eine Bestellung vom 30. Dezember 2026, die erst im Januar 2027 abgebucht wird,
+  liegt also im ZIP für 2026, gehört aber ins Jahr 2027. Vergleiche die Bestellungen aus dem
+  Dezember mit deinem Kontoauszug, auch die aus dem Dezember davor.</p>
+  <p>Heb die PDF-Dateien auf, auch wenn du sie ausdruckst. Für Buchungsbelege gelten acht Jahre
+  (§ 147 AO). Im Zweifel fragst du deinen Steuerberater.</p>
+  <p>Kostenlos sind 5 Rechnungen pro Lauf. Für ein ganzes Jahr mit mehr Bestellungen brauchst du PRO
+  für 19 € einmalig, ohne Abo.</p>
+</div></section>
+
 <section><div class="wrap">
   <h2>Was du bekommst</h2>
 
@@ -271,7 +294,7 @@ footer a{color:var(--muted)}
 
 <section><div class="wrap">
   <h2>Preis</h2>
-  <p>Ein Jahresabschluss zahlt das Abo beim ersten Lauf zurück.</p>
+  <p>Einmal zahlen, kein Abo. Ein Jahresabschluss zahlt den Preis beim ersten Lauf zurück.</p>
   <div class="plans">
     <div class="plan">
       <div class="badge">Free</div>
@@ -285,8 +308,8 @@ footer a{color:var(--muted)}
     </div>
     <div class="plan pro">
       <div class="badge">Pro</div>
-      <div class="price">19 €/Jahr</div>
-      <p style="color:var(--muted);margin:0">jährliche Abrechnung</p>
+      <div class="price">19 € einmalig</div>
+      <p style="color:var(--muted);margin:0">kein Abo, keine Verlängerung</p>
       <ul>
         <li>Unbegrenzt Rechnungen pro Lauf</li>
         <li>Ganze Jahre in einem Durchgang</li>
@@ -355,7 +378,7 @@ footer a{color:var(--muted)}
 
   <details><summary>Was kostet InvoiceGrab?</summary>
     <p>Die kostenlose Version bleibt dauerhaft kostenlos und lädt 5 Rechnungen pro Lauf.
-    PRO kostet 19 €/Jahr und hebt die Begrenzung auf.</p></details>
+    PRO kostet 19 € einmalig, ohne Abo, und hebt die Begrenzung auf.</p></details>
 </div></section>
 
 <section id="ueber"><div class="wrap">
@@ -407,8 +430,8 @@ footer a{color:var(--muted)}
   "offers": [
     { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "EUR",
       "description": "5 Rechnungen pro Lauf, dauerhaft kostenlos" },
-    { "@type": "Offer", "name": "Pro (jährlich)", "price": "19", "priceCurrency": "EUR",
-      "description": "Unbegrenzt Rechnungen pro Lauf, Abrechnung pro Jahr" }
+    { "@type": "Offer", "name": "Pro (einmalig)", "price": "19", "priceCurrency": "EUR",
+      "description": "Unbegrenzt Rechnungen pro Lauf, einmalige Zahlung, kein Abo" }
   ]
 }
 </script>
@@ -432,7 +455,7 @@ footer a{color:var(--muted)}
   "name": "Amazon Rechnungen herunterladen – einzeln oder alle auf einmal",
   "url": "https://invoicegrab.de/",
   "inLanguage": "de",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-26",
   "author": { "@type": "Person", "name": "Jens Laufer", "url": "https://jenslaufer.com/" },
   "publisher": { "@type": "Organization", "name": "Solytics GmbH", "url": "https://solytics.de/",
     "logo": "https://invoicegrab.de/img/icon-128.png" },
@@ -480,7 +503,7 @@ footer a{color:var(--muted)}
     { "@type": "Question", "name": "Kann ich die Belege nach DATEV übernehmen?",
       "acceptedAnswer": { "@type": "Answer", "text": "Ja, über die index.csv im ZIP. Sie enthält Belegdatum, Belegnummer, Netto, USt-Betrag, USt-Satz, Brutto, Währung und Dateiname. Gemischte Steuersätze stehen als Splitbuchung." } },
     { "@type": "Question", "name": "Was kostet InvoiceGrab?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Die kostenlose Version bleibt dauerhaft kostenlos und lädt 5 Rechnungen pro Lauf. PRO kostet 19 €/Jahr und hebt die Begrenzung auf." } }
+      "acceptedAnswer": { "@type": "Answer", "text": "Die kostenlose Version bleibt dauerhaft kostenlos und lädt 5 Rechnungen pro Lauf. PRO kostet 19 € einmalig, ohne Abo, und hebt die Begrenzung auf." } }
   ]
 }
 </script>

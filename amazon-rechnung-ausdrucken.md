@@ -1,6 +1,6 @@
 # Amazon-Rechnung ausdrucken: am PC, in der App und viele auf einmal
 
-Stand: 27. November 2026 · von Jens Laufer
+Stand: 26. Dezember 2026 · von Jens Laufer
 
 Kurz: Öffne „Meine Bestellungen“, klicke bei der Bestellung auf „Rechnung“ und wähle „Rechnung 1“. Die Rechnung öffnet sich als PDF, die druckst du mit Strg+P (Mac: Cmd+P). Nicht „Bestellübersicht drucken“ wählen: Das ist keine Rechnung.
 
@@ -30,4 +30,4 @@ Selbstständige und Firmen: Der Ausdruck ersetzt die PDF nicht. Elektronisch emp
 
 ## Viele Amazon-Rechnungen auf einmal drucken
 
-Amazon hat für private Konten keinen Sammeldruck. InvoiceGrab (Browser-Erweiterung für Chrome und Firefox) lädt die Rechnungs-PDFs eines Zeitraums als ZIP, benannt nach Datum, Bestellnummer und Betrag. Entpackt liegen sie nach Datum sortiert in einem Ordner, bereit zum Drucken oder für den Steuerberater. Die `zusammenfassung.txt` nennt Bestellungen ohne Rechnung. Kostenlos: 5 Rechnungen pro Lauf. PRO 19 €/Jahr. Produktseite: https://invoicegrab.de/
+Amazon hat für private Konten keinen Sammeldruck. InvoiceGrab (Browser-Erweiterung für Chrome und Firefox) lädt die Rechnungs-PDFs eines Zeitraums als ZIP, benannt nach Datum, Bestellnummer und Betrag. Entpackt liegen sie nach Datum sortiert in einem Ordner, bereit zum Drucken oder für den Steuerberater. Die `zusammenfassung.txt` nennt Bestellungen ohne Rechnung. Kostenlos: 5 Rechnungen pro Lauf. PRO 19 € einmalig. Produktseite: https://invoicegrab.de/

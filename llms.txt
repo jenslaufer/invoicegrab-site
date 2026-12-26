@@ -2,11 +2,11 @@
 
 > Browser-Erweiterung für Chrome und Firefox, die alle Rechnungs-PDFs der eigenen amazon.de-Bestellungen eines Zeitraums auf einmal als ZIP herunterlädt — GoBD-konform benannt, mit DATEV-tauglichem CSV-Index.
 
-InvoiceGrab läuft im Browser in der bestehenden Amazon-Sitzung: keine Zugangsdaten, kein Upload, kein Server. Unterstützt wird ausschließlich amazon.de. Kostenlos: 5 Rechnungen pro Lauf. PRO: 19 €/Jahr, unbegrenzt.
+InvoiceGrab läuft im Browser in der bestehenden Amazon-Sitzung: keine Zugangsdaten, kein Upload, kein Server. Unterstützt wird ausschließlich amazon.de. Kostenlos: 5 Rechnungen pro Lauf. PRO: 19 € einmalig, kein Abo, unbegrenzt.
 
 ## Seiten
 
-- [Anleitung und Produktseite](https://invoicegrab.de/index.md): Amazon-Rechnungen herunterladen am PC, in der App, mit Amazon Business, bei fehlender Rechnung; alle auf einmal mit InvoiceGrab; Preis, Datenschutz
+- [Anleitung und Produktseite](https://invoicegrab.de/index.md): Amazon-Rechnungen herunterladen am PC, in der App, mit Amazon Business, bei fehlender Rechnung; alle auf einmal mit InvoiceGrab; alle Rechnungen eines Jahres für die Steuer; Preis, Datenschutz
 - [Ratgeber](https://invoicegrab.de/ratgeber.md): Übersicht aller Anleitungen
 - [Amazon-Rechnung fehlt](https://invoicegrab.de/amazon-rechnung-fehlt.md): Bestellübersicht statt Rechnung, Rechnung beim Händler oder bei Amazon anfordern, Vorsteuerabzug
 - [Amazon-Rechnung ausdrucken](https://invoicegrab.de/amazon-rechnung-ausdrucken.md): Rechnung statt Bestellübersicht drucken, am PC und am iPhone, Ausdruck und Aufbewahrung, viele Rechnungen auf einmal

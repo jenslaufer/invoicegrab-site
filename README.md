@@ -29,8 +29,8 @@ They hold three things that cost money when they break:
 
 1. `privacy.html` is pinned by sha256, so a page rebuild cannot silently move
    the store's privacy link.
-2. Every price on the page must be one ExtPay actually sells (19 €/year only;
-   the 3 €/month plan is archived since 2026-11-03). PlaylistGrab shipped a store text on 2026-08-19 promising a price
+2. Every price on the page must be one ExtPay actually sells (19 € once, no
+   subscription, since 2026-12-22). PlaylistGrab shipped a store text on 2026-08-19 promising a price
    its checkout never offered; this is the guard against repeating it.
 3. Canonical, description, store link and local assets exist — a page Google
    cannot index is the same as no page.
