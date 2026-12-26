@@ -1,6 +1,6 @@
 # Amazon-Rechnung ausdrucken: am PC, in der App und viele auf einmal
 
-Stand: 22. Dezember 2026 · von Jens Laufer
+Stand: 26. Dezember 2026 · von Jens Laufer
 
 Kurz: Öffne „Meine Bestellungen“, klicke bei der Bestellung auf „Rechnung“ und wähle „Rechnung 1“. Die Rechnung öffnet sich als PDF, die druckst du mit Strg+P (Mac: Cmd+P). Nicht „Bestellübersicht drucken“ wählen: Das ist keine Rechnung.
 
